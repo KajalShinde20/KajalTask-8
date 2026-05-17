@@ -1,0 +1,289 @@
+/* variables */
+
+:root{
+
+    --mobile-size:768px;
+}
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    overflow-x:hidden;
+}
+
+
+
+/* navbar */
+
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px;
+
+    background-color:white;
+
+    position:relative;
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    color:#2563eb;
+}
+
+
+/* links */
+
+ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:20px;
+}
+
+ul li a{
+
+    text-decoration:none;
+
+    color:black;
+}
+
+
+/* username */
+
+.username{
+
+    background-color:#dbeafe;
+
+    padding:8px 14px;
+
+    border-radius:8px;
+}
+
+
+
+/* hamburger button */
+
+.menu-btn{
+
+    display:none;
+
+    border:none;
+
+    background:none;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    position:relative;
+}
+
+
+
+/* mobile menu */
+
+.mobile-menu{
+
+    display:none;
+
+    position:absolute;
+
+    right:0;
+
+    top:45px;
+
+    background:white;
+
+    width:160px;
+
+    padding:15px;
+
+    border-radius:8px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+.mobile-menu a{
+
+    display:block;
+
+    text-decoration:none;
+
+    color:black;
+
+    margin-bottom:12px;
+}
+
+
+
+/* when button is focused show menu */
+
+.menu-btn:focus .mobile-menu{
+
+    display:block;
+}
+
+
+
+/* hero section */
+
+.hero{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:40px;
+}
+
+
+
+/* left side */
+
+.left{
+
+    width:50%;
+}
+
+.left h1{
+
+    font-size:50px;
+
+    color:#1e3a8a;
+}
+
+.left span{
+
+    color:#38bdf8;
+}
+
+.left p{
+
+    margin-top:20px;
+
+    font-size:18px;
+
+    color:gray;
+
+    line-height:28px;
+}
+
+
+/* button */
+
+.book-btn{
+
+    margin-top:25px;
+
+    padding:12px 20px;
+
+    border:none;
+
+    background-color:#2563eb;
+
+    color:white;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+
+
+/* right side */
+
+.right{
+
+    width:40%;
+}
+
+.right img{
+
+    width:100%;
+}
+
+
+
+
+
+/* mobile view */
+
+@media(max-width:768px){
+
+    /* hide normal links */
+
+    ul{
+
+        display:none;
+    }
+
+    .username{
+
+        display:none;
+    }
+
+
+    /* show hamburger */
+
+    .menu-btn{
+
+        display:block;
+    }
+
+
+    .hero{
+
+        flex-direction:column;
+
+        text-align:center;
+    }
+
+    .left{
+
+        width:100%;
+    }
+
+    .right{
+
+        width:100%;
+
+        margin-top:20px;
+    }
+
+    .left h1{
+
+        font-size:32px;
+    }
+
+    .left p{
+
+        font-size:15px;
+    }
+
+    .right img{
+
+        width:250px;
+    }
+
+}
